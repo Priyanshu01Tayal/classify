@@ -24,6 +24,6 @@ def predict_image(img_path):
 
 
 # Test image
-result, conf = predict_image("elec2.jpg")
+result, conf = predict_image("pothole.jpg");
 print("Prediction:", result)
 print("Confidence:", round(conf*100, 2), "%")
